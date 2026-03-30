@@ -1,0 +1,1 @@
+cmd_/build/cse4202-lab2/mod/paging.ko := arm-linux-gnueabihf-ld -r -EL --build-id=sha1  -T scripts/module.lds -o /build/cse4202-lab2/mod/paging.ko /build/cse4202-lab2/mod/paging.o /build/cse4202-lab2/mod/paging.mod.o;  true

@@ -1,0 +1,1 @@
+cmd_/build/cse4202-lab2/mod/Module.symvers := sed 's/ko$$/o/' /build/cse4202-lab2/mod/modules.order | scripts/mod/modpost -m -a   -o /build/cse4202-lab2/mod/Module.symvers -e -i Module.symvers   -n -T -
